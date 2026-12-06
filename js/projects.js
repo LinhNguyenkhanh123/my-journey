@@ -98,6 +98,6 @@ const projects = [
             "A Power BI dashboard that analyzes why employees leave, who is leaving and which risk factors matter most, with one-year retention targets.",
         tools: ["Data Analysis", "Power BI"],
         github: "https://github.com/LinhNguyenkhanh123/hr-attrition",
-        readme: "https://raw.githubusercontent.com/LinhNguyenkhanh123/hr-attrition/blob/main/README.md"
+        readme: "https://raw.githubusercontent.com/LinhNguyenkhanh123/hr-attrition/main/README.md"
     }
 ];
