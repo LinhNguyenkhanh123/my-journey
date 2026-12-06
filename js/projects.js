@@ -88,5 +88,16 @@ const projects = [
         tools: ["Data Analysis", "Power BI"],
         github: "https://github.com/LinhNguyenkhanh123/hr_workforce_database",
         readme: "https://raw.githubusercontent.com/LinhNguyenkhanh123/hr_workforce_database/main/README.md"
+    },
+    {
+        id: "hr-attrition",
+        title: "HR Attrition Analysis",
+        category: "Personal Project",
+        type: "Data Analysi",
+        description:
+            "A Power BI dashboard that analyzes why employees leave, who is leaving and which risk factors matter most, with one-year retention targets.",
+        tools: ["Data Analysis", "Power BI"],
+        github: "https://github.com/LinhNguyenkhanh123/hr-attrition",
+        readme: "https://github.com/LinhNguyenkhanh123/hr-attrition/blob/main/README.md"
     }
 ];
